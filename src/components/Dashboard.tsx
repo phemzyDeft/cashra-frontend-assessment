@@ -17,7 +17,8 @@ export const Dashboard: React.FC = () => {
   return (
     <div className="dashboard-container">
       <header className="dashboard-header">
-        <h1>Team Availability Dashboard</h1>
+        <h1>Team Availability</h1>
+        <p>Real-time status tracking for your squad</p>
       </header>
 
       <main>

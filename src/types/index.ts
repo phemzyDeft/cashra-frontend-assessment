@@ -6,5 +6,5 @@ export interface TeamMember {
   role: string;
   status: Status;
   tasksCompleted: number;
-  returnTime: string | null; // ISO string
+  returnTime: string | null;
 }

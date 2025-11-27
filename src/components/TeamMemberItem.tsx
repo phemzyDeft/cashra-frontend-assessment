@@ -15,12 +15,22 @@ export const TeamMemberItem: React.FC<TeamMemberItemProps> = ({ member, onUpdate
   return (
     <div className={`member-card ${member.status}`}>
       <div className="member-info">
-        <h3>{member.name}</h3>
+        <div className="member-header">
+          <span className="status-dot"></span>
+          <h3>{member.name}</h3>
+        </div>
         <p className="role">{member.role}</p>
-        <div className="stats">
-          <span>Tasks: {member.tasksCompleted}</span>
+
+        <div className="member-meta">
+          <div className="meta-item">
+            <span>✓</span>
+            <span>{member.tasksCompleted} Tasks</span>
+          </div>
           {member.returnTime && (
-            <span className="return-time">Returned: {formatDate(member.returnTime)}</span>
+            <div className="meta-item">
+              <span>🕒</span>
+              <span>Returned {formatDate(member.returnTime)}</span>
+            </div>
           )}
         </div>
       </div>
